@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Stack-Kotlin%20%2B%20Wear%20OS%20(planned)-blue.svg" alt="Kotlin and Wear OS (planned)">
   <img src="https://img.shields.io/badge/Languages-8-00E5FF.svg" alt="Languages">
   <img src="https://img.shields.io/badge/Tests-none%20yet-lightgrey.svg" alt="Tests">
-  <img src="https://img.shields.io/badge/Version-0.0.1-0f6cbd.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.2-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-scaffolding-FFB020.svg" alt="Maturity">
 </p>
 
@@ -27,7 +27,7 @@
 
 | | |
 |---|---|
-| 版本 | `0.0.1` |
+| 版本 | `0.0.2` |
 | 成熟度 | 脚手架 |
 | 测试 | 暂无（仅有仓库检查） |
 | 技术栈 | Kotlin 和 Wear OS（计划） |
@@ -101,7 +101,7 @@ CI 运行仓库检查以及这些检查自身的测试。手表应用本身没�
 
 ## 🏗️ 构建与发布
 
-没有构建，也没有发布，因为应用还没有任何版本。`VERSION`、清单和变更日志中的版本 `0.0.1` 是仓库基础的版本。
+没有构建，也没有发布，因为应用还没有任何版本。`VERSION`、清单和变更日志中的版本 `0.0.2` 是仓库基础的版本。
 
 ## 📂 仓库结构
 

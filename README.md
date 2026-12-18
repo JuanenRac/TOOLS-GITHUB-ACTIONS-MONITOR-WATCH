@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Stack-Kotlin%20%2B%20Wear%20OS%20(planned)-blue.svg" alt="Kotlin and Wear OS (planned)">
   <img src="https://img.shields.io/badge/Languages-8-00E5FF.svg" alt="Languages">
   <img src="https://img.shields.io/badge/Tests-none%20yet-lightgrey.svg" alt="Tests">
-  <img src="https://img.shields.io/badge/Version-0.0.1-0f6cbd.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.2-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-scaffolding-FFB020.svg" alt="Maturity">
 </p>
 
@@ -27,7 +27,7 @@
 
 | | |
 |---|---|
-| Version | `0.0.1` |
+| Version | `0.0.2` |
 | Maturity | Scaffolding |
 | Tests | None yet (only the checks of the repository) |
 | Stack | Kotlin and Wear OS (planned) |
@@ -101,7 +101,7 @@ The CI runs the checks of the repository and the tests of those checks. The watc
 
 ## 🏗️ Build & Release
 
-There is no build and no release, because no version of the app exists. The version `0.0.1` in `VERSION`, in the manifest and in the changelog is that of the base of the repository.
+There is no build and no release, because no version of the app exists. The version `0.0.2` in `VERSION`, in the manifest and in the changelog is that of the base of the repository.
 
 ## 📂 Repository Structure
 

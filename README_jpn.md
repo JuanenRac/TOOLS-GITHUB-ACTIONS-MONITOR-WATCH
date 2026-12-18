@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Stack-Kotlin%20%2B%20Wear%20OS%20(planned)-blue.svg" alt="Kotlin and Wear OS (planned)">
   <img src="https://img.shields.io/badge/Languages-8-00E5FF.svg" alt="Languages">
   <img src="https://img.shields.io/badge/Tests-none%20yet-lightgrey.svg" alt="Tests">
-  <img src="https://img.shields.io/badge/Version-0.0.1-0f6cbd.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.2-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-scaffolding-FFB020.svg" alt="Maturity">
 </p>
 
@@ -27,7 +27,7 @@
 
 | | |
 |---|---|
-| バージョン | `0.0.1` |
+| バージョン | `0.0.2` |
 | 成熟度 | 足場 |
 | テスト | まだなし（リポジトリのチェックのみ） |
 | 技術スタック | Kotlin と Wear OS（計画） |
@@ -101,7 +101,7 @@ CI はリポジトリのチェックと、そのチェック自体のテスト�
 
 ## 🏗️ ビルドとリリース
 
-ビルドもリリースもありません。アプリのバージョンがまだ存在しないためです。`VERSION`、マニフェスト、変更履歴にあるバージョン `0.0.1` は、リポジトリの土台のものです。
+ビルドもリリースもありません。アプリのバージョンがまだ存在しないためです。`VERSION`、マニフェスト、変更履歴にあるバージョン `0.0.2` は、リポジトリの土台のものです。
 
 ## 📂 リポジトリの構成
 

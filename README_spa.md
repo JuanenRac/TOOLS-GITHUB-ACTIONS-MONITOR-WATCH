@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Stack-Kotlin%20%2B%20Wear%20OS%20(planned)-blue.svg" alt="Kotlin and Wear OS (planned)">
   <img src="https://img.shields.io/badge/Languages-8-00E5FF.svg" alt="Languages">
   <img src="https://img.shields.io/badge/Tests-none%20yet-lightgrey.svg" alt="Tests">
-  <img src="https://img.shields.io/badge/Version-0.0.1-0f6cbd.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.2-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-scaffolding-FFB020.svg" alt="Maturity">
 </p>
 
@@ -27,7 +27,7 @@
 
 | | |
 |---|---|
-| Versión | `0.0.1` |
+| Versión | `0.0.2` |
 | Madurez | Andamiaje |
 | Pruebas | Ninguna todavía (solo las comprobaciones del repositorio) |
 | Pila tecnológica | Kotlin y Wear OS (previsto) |
@@ -101,7 +101,7 @@ El CI ejecuta las comprobaciones del repositorio y las pruebas de esas comprobac
 
 ## 🏗️ Compilación y publicación
 
-No hay compilación ni release, porque no existe ninguna versión de la app. La versión `0.0.1` de `VERSION`, del manifiesto y del registro de cambios es la de la base del repositorio.
+No hay compilación ni release, porque no existe ninguna versión de la app. La versión `0.0.2` de `VERSION`, del manifiesto y del registro de cambios es la de la base del repositorio.
 
 ## 📂 Estructura del repositorio
 

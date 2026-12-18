@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Stack-Kotlin%20%2B%20Wear%20OS%20(planned)-blue.svg" alt="Kotlin and Wear OS (planned)">
   <img src="https://img.shields.io/badge/Languages-8-00E5FF.svg" alt="Languages">
   <img src="https://img.shields.io/badge/Tests-none%20yet-lightgrey.svg" alt="Tests">
-  <img src="https://img.shields.io/badge/Version-0.0.1-0f6cbd.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.2-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-scaffolding-FFB020.svg" alt="Maturity">
 </p>
 
@@ -27,7 +27,7 @@
 
 | | |
 |---|---|
-| Version | `0.0.1` |
+| Version | `0.0.2` |
 | Maturité | Échafaudage |
 | Tests | Aucun pour l'instant (seulement les contrôles du dépôt) |
 | Pile technique | Kotlin et Wear OS (prévu) |
@@ -101,7 +101,7 @@ Le CI exécute les contrôles du dépôt et les tests de ces contrôles. L'appli
 
 ## 🏗️ Compilation et publication
 
-Il n'y a ni compilation ni release, car aucune version de l'application n'existe. La version `0.0.1` de `VERSION`, du manifeste et du journal des modifications est celle de la base du dépôt.
+Il n'y a ni compilation ni release, car aucune version de l'application n'existe. La version `0.0.2` de `VERSION`, du manifeste et du journal des modifications est celle de la base du dépôt.
 
 ## 📂 Structure du dépôt
 

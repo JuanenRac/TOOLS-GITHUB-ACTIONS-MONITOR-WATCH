@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Stack-Kotlin%20%2B%20Wear%20OS%20(planned)-blue.svg" alt="Kotlin and Wear OS (planned)">
   <img src="https://img.shields.io/badge/Languages-8-00E5FF.svg" alt="Languages">
   <img src="https://img.shields.io/badge/Tests-none%20yet-lightgrey.svg" alt="Tests">
-  <img src="https://img.shields.io/badge/Version-0.0.1-0f6cbd.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-0.0.2-0f6cbd.svg" alt="Version">
   <img src="https://img.shields.io/badge/Maturity-scaffolding-FFB020.svg" alt="Maturity">
 </p>
 
@@ -27,7 +27,7 @@
 
 | | |
 |---|---|
-| Version | `0.0.1` |
+| Version | `0.0.2` |
 | Reifegrad | Gerüst |
 | Tests | Noch keine (nur die Prüfungen des Repositorys) |
 | Technologie-Stack | Kotlin und Wear OS (geplant) |
@@ -101,7 +101,7 @@ Die CI führt die Prüfungen des Repositorys und die Tests dieser Prüfungen aus
 
 ## 🏗️ Build und Veröffentlichung
 
-Es gibt weder Build noch Release, weil keine Version der App existiert. Die Version `0.0.1` in `VERSION`, im Manifest und im Changelog ist die der Grundlage des Repositorys.
+Es gibt weder Build noch Release, weil keine Version der App existiert. Die Version `0.0.2` in `VERSION`, im Manifest und im Changelog ist die der Grundlage des Repositorys.
 
 ## 📂 Struktur des Repositorys
 

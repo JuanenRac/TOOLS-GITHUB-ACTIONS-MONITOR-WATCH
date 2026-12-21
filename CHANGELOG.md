@@ -4,6 +4,10 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Changed
+
+- The README now starts with the name and e-mail of the author.
+
 ## [0.0.2] - Wear OS target and workflows without timers
 
 - **Raised the version to 0.0.2:** `VERSION`, the manifest and the README files in eight languages carry the new version.
